@@ -3,9 +3,9 @@
 // Firebase Auth + Firestore conectado
 // ============================================================
 
-import { initializeApp } from "https://www.gstatic.com/firebasejs/12.19.0/firebase-app.js";
-import { getAuth, createUserWithEmailAndPassword, signInWithEmailAndPassword, signOut, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/12.19.0/firebase-auth.js";
-import { getFirestore, doc, setDoc, getDoc, updateDoc, increment, collection, getDocs, orderBy, query } from "https://www.gstatic.com/firebasejs/12.19.0/firebase-firestore.js";
+import { initializeApp } from "https://www.gstatic.com/firebasejs/12.18.0/firebase-app.js";
+import { getAuth, createUserWithEmailAndPassword, signInWithEmailAndPassword, signOut, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/12.18.0/firebase-auth.js";
+import { getFirestore, doc, setDoc, getDoc, updateDoc, increment, collection, getDocs, orderBy, query } from "https://www.gstatic.com/firebasejs/12.18.0/firebase-firestore.js";
 
 // ── Configuración Firebase ────────────────────────────────────
 const firebaseConfig = {
@@ -28,12 +28,12 @@ let currentUserData = null;
 
 // ── On Tap (menú de cervezas — datos estáticos) ───────────────
 const MENU_ITEMS = [
-  { name: "Campfire Amber Ale", style: "Amber Ale", desc: "Caramelo, toffee y un toque ahumado. Perfecta para la noche.", price: 85 },
-  { name: "Trail Pale Ale", style: "Pale Ale", desc: "Cítrica, refrescante, con lúpulo floral. Ideal para empezar.", price: 80 },
-  { name: "Summit Stout", style: "Stout", desc: "Chocolate amargo, café y cuerpo robusto. Para los valientes.", price: 90 },
-  { name: "Birch IPA", style: "IPA", desc: "Amarga, resinosa y con aroma tropical intenso.", price: 95 },
-  { name: "Ember Wheat", style: "Wheat Beer", desc: "Suave, con notas de plátano y clavo. Muy tomable.", price: 75 },
-  { name: "Basecamp Lager", style: "Lager", desc: "Limpia, fresca y equilibrada. El clásico de la casa.", price: 70 },
+  { name: "Bonfire", style: "Amber Ale", desc: "Caramelo, toffee y un toque ahumado. Perfecta para la noche.", price: 90 },
+  { name: "Happy Camper", style: "Pale Ale", desc: "Cítrica, refrescante, con lúpulo floral. Ideal para empezar.", price: 90 },
+  { name: "Lights Out", style: "Stout", desc: "Chocolate amargo, café y cuerpo robusto. Para los valientes.", price: 95 },
+  { name: "Mountain Man", style: "IPA", desc: "Amarga, resinosa y con aroma tropical intenso.", price: 100 },
+  { name: "La hefe", style: "Hefeweizen", desc: "Suave, con notas de plátano y clavo. Muy tomable.", price: 85 },
+  { name: "Lagerfeuer", style: "Kolsch", desc: "Limpia, fresca y equilibrada.", price: 90 },
 ];
 
 // ── Parches (badges) ──────────────────────────────────────────
